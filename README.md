@@ -7,10 +7,10 @@
 ## 🇷🇺 Русский
 
 ### 🔗 Демонстрация проекта
-👉 **[Открыть Live Demo (GitHub Pages)](https://github.io)**
+👉 **[Открыть Live Demo (GitHub Pages)](https://spooky292.github.io/ResponsiveLandingPage/)**
 
 ### 📌 Описание проекта
-Адаптивная, кроссбраузерная верстка информационно-развлекательного портала и онлайн-радио (W-Wave Radio). Проект разработан с соблюдением семантики HTML5, 
+Адаптивная, кроссбраузерная верстка сайта онлайн-радио (W-Wave Radio). Проект разработан с соблюдением семантики HTML5, 
 методологии БЭМ и корректным отображением на всех типах устройств, от мобильных экранов (`320px`) до широкоформатных мониторов.
 
 ### 🛠 Стек технологий и библиотеки
@@ -39,10 +39,10 @@
 ## 🇬🇧 English
 
 ### 🔗 Live Preview
-👉 **[Open Live Demo (GitHub Pages)]([https://github.io](https://spooky292.github.io/ResponsiveLandingPage/#))**
+👉 **[Open Live Demo (GitHub Pages)](https://spooky292.github.io/ResponsiveLandingPage/)**
 
 ### 📌 Project Overview
-Responsive, cross-browser frontend implementation of an online radio and media portal (W-Wave Radio). Built with semantic HTML5, BEM methodology, and full layout adaptability across all screen resolutions — from mobile devices (`320px`) to widescreen desktop displays.
+Responsive, cross-browser frontend implementation of an online radio website (W-Wave Radio). Built with semantic HTML5, BEM methodology, and full layout adaptability across all screen resolutions — from mobile devices (`320px`) to widescreen desktop displays.
 
 ### 🛠 Tech Stack & Libraries
 * **HTML5** — semantic markup and accessibility attributes (`ARIA`).
@@ -63,4 +63,4 @@ Responsive, cross-browser frontend implementation of an online radio and media p
 * `img/` — optimized raster images and SVG icons.
 
 ### 📬 Contact for Web Development & Frontend Inquiries
-* **Telegram:** [@Davidx5](https://t.me)
+* **Telegram:** [@Davidx5](https://t.me/Davidx5)
